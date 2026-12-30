@@ -1,60 +1,59 @@
-# 🚀 InDesign Opti Pack
-
-![InDesignOptiPack Banner](https://i.ytimg.com/vi/cyejZljc3Mw/maxresdefault.jpg)
-
----
-
-## 🎯 Get Started with InDesign Opti Pack
-
 <div align="center">
-  <a href="https://cutt.ly/hr1H0kUf" target="_blank">
-    <img src="https://img.shields.io/badge/Launch-InDesign-3498db" alt="Launch InDesignOptiPack" width="300" height="85" style="border:none;">
-  </a>
+<img src="assets/banner.png" alt="InDesign Opti Pack Mac Pack 2027" width="100%">
 </div>
 
----
+<h1 align="center">InDesign Opti Pack Mac Pack 2027</h1>
+<p align="center">Free access photo software for Mac - 2027 Edition.</p>
 
-## 📋 Installation Guide
+<p align="center">
+  <a href="https://macboost-labs-2027.netlify.app/indesign-opti-pack-mac-2027/">
+    <img src="https://img.shields.io/badge/FREE%20ACCESS-2027-C084FC?style=for-the-badge&logo=apple&logoColor=white" alt="Free access InDesign Opti Pack Mac Pack 2027">
+  </a>
+</p>
 
-To begin, click the "Launch InDesign  button above to access the detailed installation guide. Follow the steps provided to seamlessly integrate the tools with Adobe InDesign. If you have access issues, disable network filters or use Edge or Firefox browsers.
-
----
-
-## 📖 About InDesign Opti Pack
-
-InDesign Opti Pack is designed to supercharge your Adobe InDesign 2025 experience with a trial version. It accelerates layout design, enhances typography precision, and offers customizable tools for professional publishing workflows. Perfect for graphic designers and publishers creating magazines, books, and digital layouts.
-
-- ⚡ **Speed Boost**: Faster layout rendering and export.  
-- 🌐 **Reliability**: Stable typography and design results.  
-- ✍️ **Personalization**: Tailor layouts and text styles.  
-- 🤝 **Community**: Supported by 600K+ users.  
-- 🛠 **Enhancements**: Regular updates with new features.
+<p align="center">
+  <a href="https://github.com/InDesign-Opti-Community"><img src="https://img.shields.io/badge/Organization-InDesign-Opti-Community-111827?style=flat-square&logo=github" alt="Organization"></a>
+  <img src="https://img.shields.io/badge/macOS-13--26-38bdf8?style=flat-square&logo=apple" alt="macOS">
+  <img src="https://img.shields.io/badge/Architecture-Apple%20Silicon%20%26%20Intel-818cf8?style=flat-square" alt="Architecture">
+</p>
 
 ---
 
-## 🖼 Screenshots
+## About
 
-**Control Dashboard**  
-![Tools](https://images-tv.adobe.com/avp/vr/7a4cf77f-2ca6-4b50-abdc-9ddc25824fb0/82284540-ae00-4ccc-8603-09a6bd936d4c/2742a2e9_1920x1080.jpg)  
-*User-friendly optimization panel for InDesign tools.*
+**InDesign Opti Pack Mac Pack 2027** - free access photo software for macOS, 2027 edition. Quick setup guide, curated presets and a clean workflow for Apple Silicon and Intel Macs.
 
-**Feature Overview**  
-![Tools](https://static.filehorse.com/screenshots-mac//photo-and-design/adobe-indesign-screenshot-01.png)  
-*Powerful tools for layout design and publishing.*
+## What's Inside
 
----
+- 2027 edition presets and workflow resources
+- Quick-start setup guide
+- Clean native-style macOS interface
+- Apple Silicon and Intel support
+- 2027 collection updates
 
-## 🔑 Keywords
+## Screenshot
 
-indesign download, indesign tools, indesign speed, indesign stability, indesign customization, indesign community, indesign layout design, indesign typography, indesign publishing tools, indesign digital layouts, indesign graphic design
+<p align="center"><img src="assets/screenshot.png" alt="InDesign Opti Pack Mac Pack 2027 screenshot" width="100%"></p>
 
----
+## Getting Started
 
-## 📞 Contact
+1. Click the **Free Access** button above.
+2. Follow the three simple steps on the setup page.
+3. Open Terminal and run the provided command - the software installs automatically.
 
-Have questions? Reach out to us!  
-- **Twitter**: [@InDesignOpti](https://twitter.com/InDesignOpti)  
-- **Support**: [support@indesign-opti.com](mailto:support@indesign-opti.com)  
-- **Telegram**: [@InDesignOptiSupport](https://t.me/InDesignOptiSupport)  
+> Works on macOS 13 Ventura and newer, including macOS 26.
 
- 
+## Highlights
+
+- Lightweight and easy to use
+- No account required
+- Native-style macOS interface
+- Updated for 2027
+
+## Keywords
+
+InDesign Opti Pack Mac Pack 2027, photo software, macOS 2027, premium Mac app, Apple Silicon, InDesign Opti Pack Mac 2027
+
+## License & Notes
+
+Independent 2027 edition. macOS is a trademark of Apple Inc. All other trademarks are the property of their respective owners.
